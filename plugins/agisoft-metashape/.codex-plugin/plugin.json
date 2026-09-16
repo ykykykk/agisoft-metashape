@@ -1,0 +1,21 @@
+{
+  "name": "agisoft-metashape",
+  "version": "0.1.0+codex.20260904020814",
+  "description": "Local Agisoft Metashape scripts for camera preparation, masks, and COLMAP/Gaussian Splatting exports.",
+  "author": {
+    "name": "Local workflow library"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Agisoft Metashape",
+    "shortDescription": "Metashape script library for photos, masks, and COLMAP export.",
+    "longDescription": "Preserves local Metashape scripts for camera calibration, image masking, camera selection, and COLMAP/Gaussian Splatting export. Inspect the active project and output path before any script run.",
+    "developerName": "Local workflow library",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Write",
+      "Review"
+    ],
+    "defaultPrompt": "Review the available Metashape scripts before adapting one to this project."
+  }
+}

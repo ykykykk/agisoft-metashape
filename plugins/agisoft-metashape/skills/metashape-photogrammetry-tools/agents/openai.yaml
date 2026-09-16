@@ -1,0 +1,4 @@
+interface:
+  display_name: "Metashape Photogrammetry Tools"
+  short_description: "Adapt local Metashape scripts safely."
+  default_prompt: "Use $metashape-photogrammetry-tools to review the local Metashape exporter scripts."

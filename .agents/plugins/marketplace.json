@@ -1,0 +1,20 @@
+{
+  "name": "agisoft-metashape-local",
+  "interface": {
+    "displayName": "Agisoft Metashape Local"
+  },
+  "plugins": [
+    {
+      "name": "agisoft-metashape",
+      "source": {
+        "source": "local",
+        "path": "./plugins/agisoft-metashape"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
